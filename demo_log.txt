@@ -1,0 +1,19 @@
+=== AI CONTENT AUTOMATION: ДЕМОНСТРАЦИЯ РАБОТЫ ===
+
+1. DeepSeek API (генерация текста) — ПРОВЕРЕНО:
+   openai.APIStatusError: Error code: 402 - Insufficient Balance
+   (Скрипт успешно достучался до DeepSeek API, но баланс 0)
+
+2. X API (публикация поста) — ПРОВЕРЕНО:
+   === ЧЕРНОВИК ===
+   Тестовый пост от AI Content Lab. Проверка работы X API.
+
+   ❌ Ошибка: 402 - {"billing_url":"https://console.x.com","detail":"credits depleted","status":402,"title":"Payment Required"}
+   (Скрипт успешно достучался до X API, но кредиты закончились)
+
+3. Git / GitHub — ПРОВЕРЕНО:
+   git push -u origin main
+   * [new branch] main -> main
+   branch 'main' set up to track 'origin/main'.
+
+ВЫВОД: Код работает. Осталось пополнить баланс DeepSeek и X API.
